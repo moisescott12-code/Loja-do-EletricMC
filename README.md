@@ -6,6 +6,6 @@
 
   <p>The fastest path from prompt to production with Gemini.</p>
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+  <a href="https://ais-dev-6sem6jozgs2k7rhv33na7z-135707585634.us-west2.run.app">Start building</a>
 
 </div>
